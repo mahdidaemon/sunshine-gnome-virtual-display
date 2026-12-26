@@ -1,14 +1,26 @@
+<div align="center">
+
 # sunshine-gnome-virtual-display
 
-![Moonlight opens Extend on a laptop: a virtual monitor at the laptop's 2400x1600 @ 120 Hz appears to the right of the host's monitor and takes the top bar, a window is dragged onto it and shows on the laptop, and Quit puts the desk back](docs/images/extend.gif)
+**Turn any laptop, tablet, or TV into an extra monitor on GNOME Wayland at its native resolution and refresh rate, with no HDMI dummy plug.**
 
-[![tests](https://github.com/emoubarak/sunshine-gnome-virtual-display/actions/workflows/tests.yml/badge.svg)](https://github.com/emoubarak/sunshine-gnome-virtual-display/actions/workflows/tests.yml)
+[![Tests](https://github.com/emoubarak/sunshine-gnome-virtual-display/actions/workflows/tests.yml/badge.svg)](https://github.com/emoubarak/sunshine-gnome-virtual-display/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-3a9bff)](LICENSE)
+![GNOME Wayland](https://img.shields.io/badge/desktop-GNOME%20Wayland-30d158)
 
-**Turn a laptop, tablet or TV into an extra screen of your GNOME Wayland PC, at its own resolution, with no dummy plug.**
+<p>
+  <a href="#install">Quick Start</a>
+</p>
 
-- A **virtual monitor** for Sunshine and Moonlight that takes each client's resolution and refresh rate.
-- Extend next to your monitors, or use it as the only screen; your layout comes back when the stream ends.
-- One installer writes the sudo rules, services, Sunshine settings and three Moonlight entries.
+<img src="docs/images/extend.gif" alt="Moonlight opens Extend on a laptop: a virtual monitor at 2400x1600 @ 120 Hz appears and cleans up on Quit" width="95%">
+
+</div>
+
+---
+
+- **Exact client resolution & refresh rate:** creates a virtual monitor matching your Moonlight client automatically.
+- **Extend or solo display:** extend next to physical monitors or stream headless; your original desktop layout restores cleanly when the stream ends.
+- **Single-command setup:** installs sudo rules, systemd services, Sunshine config, and three Moonlight app entries.
 
 ## Install
 
