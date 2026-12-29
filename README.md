@@ -4,7 +4,7 @@
 
 **Turn any laptop, tablet, or TV into an extra monitor on GNOME Wayland at its native resolution and refresh rate, with no HDMI dummy plug.**
 
-[![Tests](https://github.com/emoubarak/sunshine-gnome-virtual-display/actions/workflows/tests.yml/badge.svg)](https://github.com/emoubarak/sunshine-gnome-virtual-display/actions/workflows/tests.yml)
+[![Tests](https://github.com/mahdidaemon/sunshine-gnome-virtual-display/actions/workflows/tests.yml/badge.svg)](https://github.com/mahdidaemon/sunshine-gnome-virtual-display/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3a9bff)](LICENSE)
 ![GNOME Wayland](https://img.shields.io/badge/desktop-GNOME%20Wayland-30d158)
 
@@ -25,7 +25,7 @@
 ## Install
 
 ```bash
-git clone https://github.com/emoubarak/sunshine-gnome-virtual-display.git
+git clone https://github.com/mahdidaemon/sunshine-gnome-virtual-display.git
 cd sunshine-gnome-virtual-display
 ./install.sh                 # add --stream-qos if the host streams over Wi-Fi
 ```
