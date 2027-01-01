@@ -15,7 +15,7 @@ keep the top bar and new windows on your physical monitor, set `extend_primary =
 ## Do I need an HDMI dummy plug?
 
 No. The tool gives an unused port of your GPU a monitor description (EDID), and the kernel then treats the port as a plugged
-monitor. You need one free DisplayPort or HDMI output on an AMD or Intel GPU.
+monitor. You need one free DisplayPort or HDMI output on an AMD GPU, or a free HDMI output on an Intel GPU.
 
 ## Does it work with an NVIDIA card?
 
