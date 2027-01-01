@@ -2,14 +2,16 @@
 
 # sunshine-gnome-virtual-display
 
-**Turn any laptop, tablet, or TV into an extra monitor on GNOME Wayland at its native resolution and refresh rate, with no HDMI dummy plug.**
+**Sunshine virtual display for Linux: turn any laptop, tablet, or TV into an extra monitor on GNOME Wayland at its native resolution and refresh rate, with no HDMI dummy plug.**
 
 [![Tests](https://github.com/mahdidaemon/sunshine-gnome-virtual-display/actions/workflows/tests.yml/badge.svg)](https://github.com/mahdidaemon/sunshine-gnome-virtual-display/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3a9bff)](LICENSE)
 ![GNOME Wayland](https://img.shields.io/badge/desktop-GNOME%20Wayland-30d158)
 
 <p>
-  <a href="#install">Quick Start</a>
+  <a href="#install">Quick Start</a> ·
+  <a href="docs/FAQ.md">FAQ</a> ·
+  <a href="docs/troubleshooting.md">Troubleshooting</a>
 </p>
 
 <img src="docs/images/extend.gif" alt="Moonlight opens Extend on a laptop: a virtual monitor at 2400x1600 @ 120 Hz appears and cleans up on Quit" width="95%">
